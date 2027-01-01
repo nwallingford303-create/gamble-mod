@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donuthost",
+  "version": "0.7.2",
+  "name": "Donut Host",
+  "description": "Giveaway and auction host overlay for DonutSMP",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.donuthost.DonutHost"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
